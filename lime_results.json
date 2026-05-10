@@ -1,0 +1,162 @@
+[
+  {
+    "patient_index": 0,
+    "predicted_risk_score": 0.911441,
+    "attributions": {
+      "age": 0.005815,
+      "systolic_bp": 0.003729,
+      "diastolic_bp": -5.1e-05,
+      "glucose": 0.002381,
+      "cholesterol": 0.005669,
+      "heart_rate": -0.005227,
+      "spo2": 0.000382,
+      "bmi": 0.000889,
+      "smoker": -0.000903,
+      "diabetes_history": 0.040526
+    }
+  },
+  {
+    "patient_index": 1,
+    "predicted_risk_score": 0.64356,
+    "attributions": {
+      "age": 0.01642,
+      "systolic_bp": -0.006585,
+      "diastolic_bp": -0.001193,
+      "glucose": -0.004525,
+      "cholesterol": 0.013205,
+      "heart_rate": -0.000336,
+      "spo2": 0.0012,
+      "bmi": -0.012396,
+      "smoker": 0.000525,
+      "diabetes_history": 0.094202
+    }
+  },
+  {
+    "patient_index": 2,
+    "predicted_risk_score": 0.429698,
+    "attributions": {
+      "age": -0.001852,
+      "systolic_bp": -0.007438,
+      "diastolic_bp": -0.006489,
+      "glucose": 0.004546,
+      "cholesterol": -0.003558,
+      "heart_rate": -0.002874,
+      "spo2": 0.005363,
+      "bmi": -0.004005,
+      "smoker": -0.001579,
+      "diabetes_history": 0.00186
+    }
+  },
+  {
+    "patient_index": 3,
+    "predicted_risk_score": 0.87628,
+    "attributions": {
+      "age": 0.004921,
+      "systolic_bp": -0.002015,
+      "diastolic_bp": 0.000428,
+      "glucose": -9e-06,
+      "cholesterol": -0.00885,
+      "heart_rate": -0.0001,
+      "spo2": -0.001874,
+      "bmi": -0.005376,
+      "smoker": 0.082428,
+      "diabetes_history": 0.087002
+    }
+  },
+  {
+    "patient_index": 5,
+    "predicted_risk_score": 0.684085,
+    "attributions": {
+      "age": 0.027167,
+      "systolic_bp": -0.004858,
+      "diastolic_bp": 0.023324,
+      "glucose": -0.007134,
+      "cholesterol": -0.02248,
+      "heart_rate": 0.002205,
+      "spo2": 0.000744,
+      "bmi": 0.142958,
+      "smoker": 0.002183,
+      "diabetes_history": 0.002319
+    }
+  },
+  {
+    "patient_index": 4,
+    "predicted_risk_score": 0.261463,
+    "attributions": {
+      "age": 0.002958,
+      "systolic_bp": 0.008284,
+      "diastolic_bp": 0.000279,
+      "glucose": 0.001952,
+      "cholesterol": -0.002478,
+      "heart_rate": -0.008886,
+      "spo2": -0.01514,
+      "bmi": -0.005388,
+      "smoker": -0.001021,
+      "diabetes_history": -0.001193
+    }
+  },
+  {
+    "patient_index": 10,
+    "predicted_risk_score": 0.801274,
+    "attributions": {
+      "age": 0.001184,
+      "systolic_bp": 0.007011,
+      "diastolic_bp": -0.000714,
+      "glucose": -0.002036,
+      "cholesterol": -0.001013,
+      "heart_rate": 0.005357,
+      "spo2": -0.000511,
+      "bmi": -0.000146,
+      "smoker": -0.000795,
+      "diabetes_history": 0.000769
+    }
+  },
+  {
+    "patient_index": 18,
+    "predicted_risk_score": 0.753235,
+    "attributions": {
+      "age": -0.004488,
+      "systolic_bp": -0.006256,
+      "diastolic_bp": -0.00742,
+      "glucose": -0.007755,
+      "cholesterol": -0.012438,
+      "heart_rate": 0.005027,
+      "spo2": 0.001206,
+      "bmi": 0.001289,
+      "smoker": 0.00294,
+      "diabetes_history": -0.000445
+    }
+  },
+  {
+    "patient_index": 21,
+    "predicted_risk_score": 0.518076,
+    "attributions": {
+      "age": 0.018107,
+      "systolic_bp": 0.014709,
+      "diastolic_bp": 0.001076,
+      "glucose": -0.012861,
+      "cholesterol": 0.013345,
+      "heart_rate": 0.006589,
+      "spo2": 4.4e-05,
+      "bmi": 0.002828,
+      "smoker": 0.001356,
+      "diabetes_history": 0.000795
+    }
+  },
+  {
+    "patient_index": 23,
+    "predicted_risk_score": 0.86843,
+    "attributions": {
+      "age": 0.005308,
+      "systolic_bp": -0.000524,
+      "diastolic_bp": -0.000341,
+      "glucose": 0.014738,
+      "cholesterol": 0.019391,
+      "heart_rate": 0.008219,
+      "spo2": -0.001205,
+      "bmi": -0.004021,
+      "smoker": 0.000891,
+      "diabetes_history": 0.001423
+    }
+  }
+]
